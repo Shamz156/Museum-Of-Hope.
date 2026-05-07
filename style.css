@@ -1,0 +1,96 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f7f9fc;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #7EC0EE, #4A90E2);
+  color: white;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Horizontal timeline */
+.timeline-horizontal {
+  display: flex;
+  overflow-x: auto;
+  gap: 40px;
+  padding: 60px 40px;
+  scroll-snap-type: x mandatory;
+}
+
+/* Each stage card */
+.stage {
+  min-width: 300px;
+  max-width: 300px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  scroll-snap-align: center;
+  transition: transform 0.3s ease;
+}
+
+.stage:hover {
+  transform: translateY(-10px);
+}
+
+.stage img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.stage h2 {
+  color: #4A90E2;
+  font-size: 1.5rem;
+}
+
+.stage h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #888;
+}
+
+.stage p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Scrollbar styling */
+.timeline-horizontal::-webkit-scrollbar {
+  height: 8px;
+}
+
+.timeline-horizontal::-webkit-scrollbar-thumb {
+  background: #4A90E2;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #4A90E2;
+  color: white;
+}

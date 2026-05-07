@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morpho Butterfly: A Journey of Hope</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #0f172a, #1e2937);
+            color: #e0f2fe;
+        }
+        .stage {
+            transition: all 0.4s ease;
+        }
+        .stage:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 35px -5px rgb(0 0 0 / 0.5);
+        }
+        .illustration {
+            background: #f8fafc;
+            border-radius: 16px;
+        }
+    </style>
+</head>
+<body class="min-h-screen font-sans">
+    <header class="text-center py-12 px-6">
+        <h1 class="text-5xl font-bold text-white mb-3">The Morpho Butterfly</h1>
+        <p class="text-2xl text-sky-300 font-light">A Journey of Hope</p>
+        
+        <!-- Added Information Section -->
+        <div class="max-w-3xl mx-auto mt-10 bg-slate-800/70 border border-sky-700 rounded-3xl p-10 text-left">
+            <h2 class="text-2xl font-semibold text-white mb-5 text-center">About the Morpho Butterfly</h2>
+            <p class="text-slate-300 leading-relaxed mb-6">
+                The Morpho butterfly is one of the most stunning butterflies in the world, known for its brilliant iridescent blue wings. 
+                Native to the tropical rainforests of Central and South America, it undergoes a remarkable four-stage metamorphosis.
+            </p>
+            <div class="grid md:grid-cols-2 gap-6 text-sm">
+                <div class="space-y-2">
+                    <p><strong class="text-sky-400">Scientific Name:</strong> <em>Morpho peleides</em></p>
+                    <p><strong class="text-sky-400">Wingspan:</strong> 15 – 20 cm</p>
+                    <p><strong class="text-sky-400">Habitat:</strong> Central & South American Rainforests</p>
+                </div>
+                <div class="space-y-2">
+                    <p><strong class="text-sky-400">Special Feature:</strong> Structural coloration (shimmering blue from light reflection)</p>
+                    <p><strong class="text-sky-400">Adult Lifespan:</strong> 2 to 4 weeks</p>
+                    <p><strong class="text-sky-400">Symbolism:</strong> Hope, Transformation & Renewal</p>
+                </div>
+            </div>
+        </div>
+
+        <p class="mt-12 text-center text-slate-400 text-lg">
+            Click on any stage to explore deeper
+        </p>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-16">
+        <section class="flex flex-col md:flex-row gap-8 overflow-x-auto pb-8">
+            
+            <!-- Egg -->
+            <a href="egg.html" target="_blank" class="stage bg-slate-800/70 backdrop-blur-md border border-sky-700 rounded-3xl p-8 flex-1 min-w-[290px] text-center">
+                <div class="illustration h-72 flex items-center justify-center mb-6 p-4">
+                    <img src="photos/morpho butterfly eggs.png" 
+                         alt="Morpho butterfly eggs"
+                         class="max-h-full rounded-2xl">
+                </div>
+                <h2 class="text-3xl font-semibold text-white mb-2">Egg</h2>
+                <h3 class="text-sky-400 text-xl mb-4">Seed of Possibility</h3>
+                <p class="text-slate-300 leading-relaxed">Small beginnings hold the promise of great transformation.</p>
+            </a>
+
+            <!-- Caterpillar -->
+            <a href="caterpillar.html" target="_blank" class="stage bg-slate-800/70 backdrop-blur-md border border-sky-700 rounded-3xl p-8 flex-1 min-w-[290px] text-center">
+                <div class="illustration h-72 flex items-center justify-center mb-6 p-4">
+                    <img src="photos/morpho caterpillar.png" 
+                         alt="Morpho caterpillar"
+                         class="max-h-full rounded-2xl">
+                </div>
+                <h2 class="text-3xl font-semibold text-white mb-2">Caterpillar</h2>
+                <h3 class="text-sky-400 text-xl mb-4">Nourishment & Struggle</h3>
+                <p class="text-slate-300 leading-relaxed">Growth requires effort, patience, and nourishment.</p>
+            </a>
+
+            <!-- Chrysalis -->
+            <a href="chrysalis.html" target="_blank" class="stage bg-slate-800/70 backdrop-blur-md border-2 border-sky-400 ring-2 ring-sky-400/50 rounded-3xl p-8 flex-1 min-w-[290px] text-center">
+                <div class="illustration h-72 flex items-center justify-center mb-6 p-4">
+                    <img src="photos/morpho chrysalis.png" 
+                         alt="Morpho chrysalis"
+                         class="max-h-full rounded-2xl">
+                </div>
+                <h2 class="text-3xl font-semibold text-white mb-2">Chrysalis</h2>
+                <h3 class="text-sky-400 text-xl mb-4">Healing in Silence</h3>
+                <p class="text-slate-300 leading-relaxed">The most powerful transformation happens in the quiet darkness.</p>
+            </a>
+
+            <!-- Butterfly -->
+            <a href="butterfly.html" target="_blank" class="stage bg-slate-800/70 backdrop-blur-md border border-sky-700 rounded-3xl p-8 flex-1 min-w-[290px] text-center">
+                <div class="illustration h-72 flex items-center justify-center mb-6 p-4">
+                    <img src="photos/morpho butterfly.png" 
+                         alt="Morpho butterfly"
+                         class="max-h-full rounded-2xl">
+                </div>
+                <h2 class="text-3xl font-semibold text-white mb-2">Butterfly</h2>
+                <h3 class="text-sky-400 text-xl mb-4">Emergence & Freedom</h3>
+                <p class="text-slate-300 leading-relaxed">From struggle emerges beauty, strength, and flight.</p>
+            </a>
+
+        </section>
+    </main>
+
+    <footer class="text-center py-12 text-slate-400 border-t border-slate-700">
+        <p>&copy; 2026 • The Morpho Journey of Hope</p>
+        <p class="text-sm mt-3 italic">"You are not stuck. You are becoming."</p>
+    </footer>
+</body>
+</html>
